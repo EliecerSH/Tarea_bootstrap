@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pokémon Landing</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="#">PokéLanding</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#carousel">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#accordion">PokéInfo</a></li>
+          <li class="nav-item"><a class="nav-link" href="#progress">Entrenamiento</a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#contactModal">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section id="carousel" class="mt-3">
+    <div id="pokecarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="https://tcgpocket.pokemon.com/_images/launch/a4a_es.png" class="d-block w-100"  alt="Pokémon World">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>¡Bienvenido Entrenador!</h5>
+            <p>Explora el mundo Pokémon con nosotros.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/ncom/software/switch/70010000004519/f43ebd5cdac98ed79b9e15c399b87e2c0d354757906f90eb3bd02aa01edc01e8" class="d-block w-100" alt="Scarlet & Violet">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Atrapa a Todos</h5>
+            <p>Descubre nuevas regiones y Pokémon únicos.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="https://lh3.googleusercontent.com/yuIzlU4BLK9x5N5Da0wMVAa84GJjtQv8-iYsWW5ftwCAWjRffVs08O6GbiaH0G0k_-yKcd8-eapuMHT1WXEk43CurAU8Wage4DQx2zBfexiUfdE=s0-e365" class="d-block w-100" alt="Pokémon Series">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Series y Aventuras</h5>
+            <p>Acompaña a Ash y Pikachu en su viaje.</p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#pokecarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#pokecarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </section>
+
+  <section id="accordion" class="container my-5">
+    <h2 class="text-center mb-4 text-danger fw-bold">PokéInfo</h2>
+    <div class="accordion" id="pokeAccordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingOne">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" 
+            data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+            ¿Qué es un Pokémon?
+          </button>
+        </h2>
+        <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne">
+          <div class="accordion-body">
+            Los Pokémon son criaturas con habilidades especiales que viven en todo el mundo. Los entrenadores los capturan y entrenan para combatir.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingTwo">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+            data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+            ¿Cómo ser un Maestro Pokémon?
+          </button>
+        </h2>
+        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo">
+          <div class="accordion-body">
+            Debes recorrer regiones, atrapar Pokémon, entrenarlos y enfrentarte a otros entrenadores para obtener medallas y participar en la Liga Pokémon.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="progress" class="container my-5">
+    <h2 class="text-center mb-4 text-danger fw-bold">Entrenamiento Pokémon</h2>
+    <p>Poder de Pikachu ⚡</p>
+    <div class="progress mb-3">
+      <div class="progress-bar bg-warning text-dark" role="progressbar" style="width: 85%;">85%</div>
+    </div>
+    <p>Resistencia de Charizard 🔥</p>
+    <div class="progress mb-3">
+      <div class="progress-bar bg-danger" role="progressbar" style="width: 90%;">90%</div>
+    </div>
+    <p>Velocidad de Greninja 💧</p>
+    <div class="progress mb-3">
+      <div class="progress-bar bg-primary" role="progressbar" style="width: 95%;">95%</div>
+    </div>
+  </section>
+
+  <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content border-danger">
+        <div class="modal-header bg-danger text-white">
+          <h5 class="modal-title" id="contactModalLabel">Contacto PokéTrainer</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="mb-3">
+              <label for="name" class="form-label">Nombre de Entrenador</label>
+              <input type="text" class="form-control" id="name" placeholder="Ash Ketchum">
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Correo</label>
+              <input type="email" class="form-control" id="email" placeholder="ash@pokemon.com">
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Mensaje</label>
+              <textarea class="form-control" id="message" rows="3" placeholder="¡Quiero ser un Maestro Pokémon!"></textarea>
+            </div>
+          </form>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+          <button type="button" class="btn btn-danger">Enviar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 11">
+    <div id="liveToast" class="toast bg-danger text-white" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="toast-header bg-warning text-dark">
+        <strong class="me-auto">PokéCenter</strong>
+        <small>Ahora</small>
+        <button type="button" class="btn-close ms-2 mb-1" data-bs-dismiss="toast"></button>
+      </div>
+      <div class="toast-body">
+        ¡Bienvenido Entrenador! 🌟 ¡Atrápalos a todos!
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const toastLive = document.getElementById('liveToast')
+      const toast = new bootstrap.Toast(toastLive)
+      toast.show()
+    })
+  </script>
+
+</body>
+</html>
